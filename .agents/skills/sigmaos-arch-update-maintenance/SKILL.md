@@ -1,6 +1,6 @@
 ---
 name: sigmaos-arch-update-maintenance
-description: Maintain SigmaOS-arch-update (sigmaos): Update notifier and management. Check for and install system updates with desktop notifications. Inspired by Arch Linux arch-update.
+description: "Maintain SigmaOS-arch-update (sigmaos): Update notifier and management. Check for and install system updates with desktop notifications. Inspired by Arch Linux arch-update."
 ---
 
 # SigmaOS-arch-update Maintenance & Parity Skill
