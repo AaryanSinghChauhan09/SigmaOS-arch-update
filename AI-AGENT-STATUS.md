@@ -8,7 +8,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-arch-update
 - **Description:** Update notifier and management. Check for and install system updates with desktop notifications. Inspired by Arch Linux arch-update.
-- **Implementation:** Shell tool(s): sigmaos-arch-update
+- **Implementation:** shell tool(s): `sigmaos-arch-update`
 - **Language:** shell · **Maturity:** Stable
 - **Tests:** no `tests/` dir · **CI workflows:** 1
 - **Last commit:** docs: sync AGENTS.md skills and add missing wiki Home.md (2026-12-20)
