@@ -4,7 +4,7 @@ Update notifier and management. Check for and install system updates with deskto
 
 ## Overview
 
-`sigmaos-arch-update` is a SigmaOS component repository. It follows the fleet-wide
+`sigmaos-arch-update` — Update notifier and management. Check for and install system updates with desktop notifications. Inspired by Arch Linux arch-update. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
