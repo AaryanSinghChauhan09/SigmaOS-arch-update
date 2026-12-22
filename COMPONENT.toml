@@ -18,8 +18,7 @@ docs = "github-wiki"
 
 [contract]
 provides = ["system_service"]
-depends_on = ["sigmaos-pacman", "sigmaos-checkupdates"]
-
+depends_on = ["SigmaOS-pacman", "SigmaOS-checkupdates"]
 [maturity]
 status = "Stable"
 test_evidence = "Shell script syntax validated"
