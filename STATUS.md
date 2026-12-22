@@ -11,7 +11,7 @@
 
 ## 2. Connections
 
-- **Provides:** `system_service`
+- **Provides:** system_service
 - **Depends On:** `sigmaos-pacman`, `sigmaos-checkupdates`
 
 ## 3. AI Agent Rules & Competitor Parity
