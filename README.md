@@ -26,6 +26,12 @@ Update notifier and management. Inspired by Arch Linux `arch-update`.
 
 - `check/apply/verbose`
 
+## What's next
+
+- Declared next milestone: Integration with sigmaos-update-system
+- Regression-watch: keep parity audits green, respond to fleet issues, and document behavior changes in `wiki/`.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
+
 ## See Also
 
 - [SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet connector & registry
