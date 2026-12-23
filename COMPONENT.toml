@@ -18,7 +18,7 @@ branch = "main"
 docs = "github-wiki"
 
 [contract]
-provides = ["system_service"]
+provides = ["sigmaos-arch-update", "system_service"]
 depends_on = ["SigmaOS-pacman", "SigmaOS-checkupdates"]
 [maturity]
 status = "Stable"
