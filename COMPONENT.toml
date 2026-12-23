@@ -8,6 +8,7 @@ kind = "system_service"
 version = "0.1.0"
 format = "bash"
 id = "sigmaos-arch-update"
+language = "shell"
 license = "GPL-3.0-or-later"
 description = "Update notifier and management. Check for and install system updates with desktop notifications. Inspired by Arch Linux arch-update."
 
