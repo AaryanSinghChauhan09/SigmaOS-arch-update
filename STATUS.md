@@ -20,6 +20,15 @@
 - **Comparable Open-Source OS Benchmarks:** Omarchy Hyprland UX, Sway/River, KDE Plasma, Linux Mint Cinnamon, GTK/Qt/Kvantum theming, greetd/SDDM.
 - Follow SigmaOS engineering standards: no stubs, SigmaOS identity only, single `main` branch, zero hardcoded secrets, AAA + FIRST tests.
 
+### Debian-Track Readiness (Debian/Mint-style stability)
+
+1. **Backend dispatch** — this component is Arch-specific; on Debian
+   trixie systems the equivalent flow is `unattended-upgrades`
+   (enabled on the live image via the debian-extras overlay). Route
+   through `SigmaOS-pm`/backend detection rather than assuming pacman.
+2. **Notification parity** — keep user-facing update notifications
+   consistent across tracks so the desktop UX does not fork.
+
 <!-- sigmaos-whats-next:begin -->
 
 ## What's next
