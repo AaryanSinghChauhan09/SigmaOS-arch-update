@@ -21,7 +21,7 @@ Use this skill whenever modifying `SigmaOS-arch-update` code, tests, manifests, 
 | **License** | GPL-3.0-or-later |
 | **Tier** | Not declared in COMPONENT.toml |
 | **Provides** | "system_service" |
-| **Depends on** | "sigmaos-pacman", "sigmaos-checkupdates" |
+| **Depends on** | "SigmaOS-pacman", "SigmaOS-checkupdates" |
 
 ## 2. Current Status
 
