@@ -3,7 +3,7 @@
 # ---
 
 [component]
-name = "sigmaos-arch-update"
+name = "SigmaOS-arch-update"
 kind = "system_service"
 version = "0.1.0"
 format = "bash"
