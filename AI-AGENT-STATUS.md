@@ -11,7 +11,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** 1 shell script(s), ~68 LOC + shell tool(s): `sigmaos-arch-update`
 - **Language:** shell · **Maturity:** Stable
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** ci: add least-privilege permissions (contents: read) (2026-12-22)
+- **Last commit:** docs(status): add Debian-track readiness section (2026-12-23)
 - **Working tree:** clean
 
 ## Connection status
