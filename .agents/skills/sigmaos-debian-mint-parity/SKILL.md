@@ -10,8 +10,8 @@ Apply this skill when aligning `SigmaOS-arch-update` (`Desktop Environment, Wayl
 ## 1. Domain Parity Benchmarks (Internal Reference Only)
 
 - **Debian Benchmark:** Debian Desktop Tasks (`tasksel`), XDG Base Directory compliance, and PipeWire + WirePlumber audio
-- **Linux Mint Benchmark:** Linux Mint Cinnamon/XApp ergonomics, `mintdesktop`, `mintwelcome` first-run polish, and cohesive Mint-Y theming
-- **Contract:** `provides`: `system_service` · `depends_on`: `SigmaOS-pacman`, `SigmaOS-checkupdates`
+- **Linux Mint Benchmark:** Linux Mint Cinnamon/XApp (`mintwelcome`), Pop!_OS `COSMIC`/`pop-shell`/`hidpi-daemon`, and Bodhi `Moksha`/low-RAM ergonomics
+- **Contract:** `provides`: `sigmaos-arch-update`, `system_service` · `depends_on`: `SigmaOS-pacman`, `SigmaOS-checkupdates`
 
 ## 2. Packaging, FHS & Identity Rules
 
